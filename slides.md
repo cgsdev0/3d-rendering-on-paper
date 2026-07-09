@@ -23,9 +23,14 @@ fonts:
 ---
 
 <style>
+:has(> video) {
+  text-align: center;
+}
 video {
-max-height: 100%;
-display: inline;
+  position: absolute;
+  max-height: 150%;
+  top: -15%;
+  left: 25%;
 }
 </style>
 
