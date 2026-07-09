@@ -150,3 +150,35 @@ layout: quote
 
 ## Triangle - Triangle = Vec&lt;Triangle&gt;
 ![img](https://cdn.badcop.live/2026/07/09/12_18.png)
+
+---
+layout: quote
+---
+
+![img](./assets/zulip.jpg)
+
+---
+layout: quote
+---
+
+<img src="./assets/cal.png" style="inset: 0; height: 100%; width: 100%; position: absolute; object-fit: contain">
+
+---
+layout: quote
+---
+
+<img src="./assets/cal2.png" style="inset: 0; height: 100%; width: 100%; position: absolute; object-fit: contain">
+
+---
+
+---
+layout: quote
+---
+
+![img](./assets/god.png)
+
+---
+layout: quote
+---
+
+<img src="./assets/yolo.png" style="inset: 0; height: 100%; width: 100%; position: absolute; object-fit: contain">
