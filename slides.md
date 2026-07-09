@@ -21,6 +21,19 @@ fonts:
 # 3D rendering on paper
 
 ---
+layout: quote
+---
+
+<style>
+img {
+transform: scale(0.8);
+margin-top: -80px;
+}
+</style>
+
+![img](https://cdn.badcop.live/2026/07/09/40_25.png)
+
+---
 
 <style>
 :has(> video) {
@@ -64,3 +77,45 @@ layout: quote
 ![img](https://cdn.badcop.live/2026/07/09/24_38.jpg)
 
 ---
+
+<style>
+img {
+width: 70%;
+transform: scaleX(-1);
+}
+</style>
+
+# ??????
+&nbsp;
+
+![img](https://cdn.badcop.live/2026/07/09/43_24.png)
+
+---
+layout: quote
+---
+
+<style>
+h1 { text-align: center; }
+</style>
+
+# 3D rendering on paper
+
+---
+layout: quote
+---
+
+<style>
+h1 { text-align: center; }
+</style>
+
+# ~~3D rendering on paper~~
+
+---
+layout: quote
+---
+
+<style>
+h1 { text-align: center; }
+</style>
+
+# triangles.
