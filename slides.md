@@ -1,7 +1,7 @@
 ---
 # try also 'default' to start simple
 # theme: eloc
-title: High Performance Bash
+title: 3D Rendering on Paper
 # apply UnoCSS classes to the current slide
 class: text-center
 transition: none
@@ -18,20 +18,18 @@ fonts:
   provider: none
 ---
 
-# high performance bash
-### (tips you hopefully never need)
+# 3D rendering on paper
 
----
-layout: quote
 ---
 
 <style>
-p {
-font-size: 1.2rem !important;
+video {
+max-height: 100%;
+display: inline;
 }
 </style>
-> *"Premature optimization is the root of all evil."*
-> -- some guy
+
+<video src="https://cdn.badcop.live/2026/07/09/26_02.mp4" autoplay loop></video>
 
 ---
 layout: quote
