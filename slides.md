@@ -119,3 +119,34 @@ h1 { text-align: center; }
 </style>
 
 # triangles.
+
+---
+layout: quote
+---
+
+![img](https://cdn.badcop.live/2026/07/09/56_09.png)
+
+---
+layout: quote
+---
+
+![img](https://cdn.badcop.live/2026/07/09/01_17.png)
+
+---
+layout: quote
+---
+
+![img](https://cdn.badcop.live/2026/07/09/04_00.png)
+
+---
+layout: quote
+---
+
+![img](https://cdn.badcop.live/2026/07/09/04_55.png)
+
+---
+layout: quote
+---
+
+## Triangle - Triangle = Vec&lt;Triangle&gt;
+![img](https://cdn.badcop.live/2026/07/09/12_18.png)
