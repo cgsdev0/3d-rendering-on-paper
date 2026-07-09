@@ -152,10 +152,69 @@ layout: quote
 ![img](https://cdn.badcop.live/2026/07/09/12_18.png)
 
 ---
-layout: quote
+layout: two-cols-header
 ---
 
-![img](./assets/zulip.jpg)
+# Glossary
+
+
+::left::
+
+<v-click>
+
+- **Point**: 3 `F64`s
+
+</v-click>
+
+<v-click>
+
+- **Line**: 2 points
+
+</v-click>
+
+<v-click>
+
+- **Triangle**: 3 points
+
+</v-click>
+
+
+<v-click>
+
+- **Face**: one triangle on a 3d model
+  * comprised of 3 `FacePart`s
+  * `eyes`
+  * `noes`
+  * `ears`
+
+</v-click>
+
+::right::
+
+<v-click>
+
+- **Hair**: screen-space projection of face
+
+</v-click>
+<v-click>
+
+- **Haircut**: clipped triangles of `Hair`
+
+</v-click>
+<v-click>
+
+- **F64**: f64, but capitalized
+  - (also sortable)
+
+</v-click>
+
+<v-click>
+
+- **Intersection**: where 2 lines meet
+  - sometimes real
+  - sometimes imaginary
+
+</v-click>
 
 ---
 layout: quote
@@ -170,8 +229,6 @@ layout: quote
 <img src="./assets/cal2.png" style="inset: 0; height: 100%; width: 100%; position: absolute; object-fit: contain">
 
 ---
-
----
 layout: quote
 ---
 
@@ -182,3 +239,88 @@ layout: quote
 ---
 
 <img src="./assets/yolo.png" style="inset: 0; height: 100%; width: 100%; position: absolute; object-fit: contain">
+
+---
+layout: center
+---
+
+![img](./assets/process/image5.png)
+
+---
+layout: center
+---
+
+![img](./assets/process/image2.png)
+
+---
+layout: center
+---
+
+![img](./assets/process/image3.png)
+
+---
+layout: center
+---
+
+![img](./assets/process/image4.png)
+
+---
+
+a few backend rewrites
+
+<v-click>
+
+- Rust that generates JS to draw lines on an HTML canvas\
+  with bash glue
+
+</v-click>
+
+<v-click>
+
+- `cursed_subtract_debug()`
+
+</v-click>
+
+<v-click>
+
+- Rust + Yew (aka React in Rust)\
+  can't really recommend it
+
+</v-click>
+
+<v-click>
+
+- interactive debugging! HTML buttons!
+
+</v-click>
+
+<v-click>
+
+- Rust + Raylib\
+  it's pretty good
+
+</v-click>
+
+<v-click>
+
+- some click/drag-based debugging features
+
+</v-click>
+
+<v-click>
+
+- but we don't really need that anymore, because
+
+</v-click>
+
+---
+layout: quote
+---
+
+<img src="./assets/crate.png" style="inset: 0; height: 100%; width: 100%; position: absolute; object-fit: contain">
+
+---
+layout: quote
+---
+
+<img src="./assets/bicolor.png" style="inset: 0; height: 100%; width: 100%; position: absolute; object-fit: contain">
